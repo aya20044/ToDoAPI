@@ -24,7 +24,7 @@ backend project to learn the fundamentals of ASP.NET Core, Entity Framework Core
 
 ##  API Endpoints
 
-![Swagger Screenshot](swagger.png)
+![Swagger Screenshot](swagger.PNG)
 
 ##  What I Learned
 
