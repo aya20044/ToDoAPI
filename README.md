@@ -24,13 +24,7 @@ backend project to learn the fundamentals of ASP.NET Core, Entity Framework Core
 
 ##  API Endpoints
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | /api/tasks | Get all tasks |
-| GET | /api/tasks/{id} | Get a task by ID |
-| POST | /api/tasks | Create a new task |
-| PUT | /api/tasks/{id} | Update an existing task |
-| DELETE | /api/tasks/{id} | Delete a task |
+![Swagger Screenshot](swagger.png)
 
 ##  What I Learned
 
