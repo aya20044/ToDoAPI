@@ -7,7 +7,7 @@ backend project to learn the fundamentals of ASP.NET Core, Entity Framework Core
 
 ##  Technologies
 
-- ASP .NET Core 8
+- ASP.NET Core 8
 - Entity Framework Core
 - SQL Server
 - AutoMapper
